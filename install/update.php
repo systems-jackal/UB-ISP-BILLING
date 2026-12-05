@@ -2,7 +2,7 @@
 <html lang="en">
 
 <head>
-    <title>PHPNuxBill Updaters</title>
+    <title>UB BILLING INSTALLER</title>
     <link rel="shortcut icon" type="image/x-icon" href="img/favicon.ico">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -20,7 +20,7 @@
         <hr>
 
         <div class="span12">
-            <h4> PHPNuxBill Updater </h4>
+            <h4> UNITYBRIDGE ISP BILLING Updater </h4>
             <pre><?php
             include '../config.php';
             try{

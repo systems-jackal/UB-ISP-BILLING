@@ -1,6 +1,6 @@
-PHPNuxBill - PHP Mikrotik Billing
+ UNITYBRIDGE(UB)-ISP-BILLING - PHP Mikrotik Billing
 
-Updated and Maintained by Alphabridge Plus PLC
+Updated and Maintained by UNITYBRIDGE 
 
 📖 Overview
 
@@ -72,25 +72,9 @@ Installation: Please refer to the provided installation instructions or document
 
 Changelog: See the CHANGELOG.md file for recent updates.
 
-🤝 Technical Support & Contact
+🤝 Technical Support & Contact: systemsjackal@gmail.com
 
-This software has been updated and is exclusively maintained by Alphabridge Plus PLC.
-
-For technical support, custom modifications, deployment assistance, or general inquiries, please contact us through the following channels:
-
-Websites:
-
-Alphabridge Plus
-
-eCity Konnect
-
-Eldoret Sherehe
-
-Email: support@eldoretsherehe.com
-
-Phone / WhatsApp: +254 723 533 129
-
-📝 License
+This software has been updated and is exclusively maintained by UNITYBRIDGE
 
 This project is licensed under the GNU General Public License version 2 or later.
 See the LICENSE file in this repository for full details.

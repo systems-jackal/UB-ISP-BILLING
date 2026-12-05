@@ -104,7 +104,7 @@ if($_app_stage!="Live"){
 <html lang="en">
 
 <head>
-    <title>PHPNuxBill Installer</title>
+    <title>UB BILLING INSTALLER</title>
     <link rel="shortcut icon" type="image/x-icon" href="img/favicon.ico">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -122,7 +122,7 @@ if($_app_stage!="Live"){
         <hr>
 
         <div class="span12">
-            <h4> PHPNuxBill Installer </h4>
+            <h4> UNITYBRIDGE ISP BILLING INSTALLER </h4>
             <?php
             if ($cn == '1') {
             ?>
@@ -137,7 +137,7 @@ if($_app_stage!="Live"){
             } elseif ($cn == '2') {
             ?>
                 <p> MySQL Connection was successfull. An error occured while adding data on MySQL. Unsuccessfull
-                    Installation. Please refer manual installation in the website github.com/ibnux/phpnuxbill/wiki or Contact Telegram @ibnux  for
+                    Installation. Please refer manual installation in the website github.com/ibnux/phpnuxbill/wiki   for
                     helping on installation</p>
             <?php
             } else {
@@ -149,7 +149,7 @@ if($_app_stage!="Live"){
         </div>
     </div>
 
-    <div class="footer">Copyright &copy; 2021 PHPNuxBill. All Rights Reserved<br /><br /></div>
+    <div class="footer">Copyright &copy; 2026 UNITYBRIDGE ISP BILLING OS. All Rights Reserved<br /><br /></div>
 </body>
 
 </html>
