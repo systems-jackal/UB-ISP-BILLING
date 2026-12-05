@@ -1,0 +1,470 @@
+
+/* =========================================
+   GRUVBOX MEDIUM DARK
+   Bootstrap 3.2.0 + Custom Layout
+   ========================================= */
+
+:root {
+    --gb-bg: #282828;
+    --gb-bg0: #282828;
+    --gb-bg1: #3c3836;
+    --gb-bg2: #504945;
+    --gb-bg3: #665c54;
+    --gb-fg: #ebdbb2;
+    --gb-gray: #a89984;
+    --gb-red: #fb4934;
+    --gb-green: #b8bb26;
+    --gb-yellow: #fabd2f;
+    --gb-blue: #83a598;
+    --gb-purple: #d3869b;
+    --gb-aqua: #8ec07c;
+    --gb-orange: #fe8019;
+}
+
+/* Base */
+
+html, body {
+    background-color: var(--gb-bg) !important;
+    color: var(--gb-fg);
+}
+
+body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+/* Main layout */
+
+#main-container {
+    background-color: var(--gb-bg1);
+    border: 1px solid var(--gb-bg2);
+    color: var(--gb-fg);
+    box-shadow: 0 5px 15px #1d2021;
+    border-radius: 5px;
+}
+
+.wrapper {
+    background-color: transparent;
+}
+
+.header,
+.header-box {
+    background-color: transparent;
+}
+
+.hd-logo {
+    color: var(--gb-yellow);
+}
+
+.footer {
+    color: var(--gb-gray);
+}
+
+.box {
+    background-color: var(--gb-bg1);
+    color: var(--gb-fg);
+    border: 1px solid var(--gb-bg3);
+    border-radius: 4px;
+}
+
+.box-two {
+    background-color: var(--gb-bg0);
+    color: var(--gb-fg);
+    border-color: var(--gb-bg2);
+}
+
+/* Typography */
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--gb-yellow);
+}
+
+p, li, label, td, th {
+    color: var(--gb-fg);
+}
+
+.text-muted,
+.text-muted small {
+    color: var(--gb-gray);
+}
+
+/* Links */
+
+a {
+    color: var(--gb-blue);
+}
+
+a:hover,
+a:focus {
+    color: var(--gb-aqua);
+}
+
+/* Horizontal rules */
+
+hr,
+.page-header {
+    border-color: var(--gb-bg2);
+}
+
+/* Buttons */
+
+.btn-default {
+    color: var(--gb-fg);
+    background-color: var(--gb-bg2);
+    border-color: var(--gb-bg3);
+}
+
+.btn-default:hover,
+.btn-default:focus,
+.btn-default:active,
+.btn-default.active {
+    color: var(--gb-fg);
+    background-color: var(--gb-bg3);
+    border-color: var(--gb-gray);
+}
+
+.btn-primary {
+    color: var(--gb-bg);
+    background-color: var(--gb-blue);
+    border-color: var(--gb-blue);
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+    color: var(--gb-bg);
+    background-color: var(--gb-aqua);
+    border-color: var(--gb-aqua);
+}
+
+.btn-success {
+    color: var(--gb-bg);
+    background-color: var(--gb-green);
+    border-color: var(--gb-green);
+}
+
+.btn-warning {
+    color: var(--gb-bg);
+    background-color: var(--gb-orange);
+    border-color: var(--gb-orange);
+}
+
+.btn-danger {
+    color: var(--gb-fg);
+    background-color: var(--gb-red);
+    border-color: var(--gb-red);
+}
+
+.btn-info {
+    color: var(--gb-bg);
+    background-color: var(--gb-aqua);
+    border-color: var(--gb-aqua);
+}
+
+/* Forms */
+
+.form-control,
+input,
+select,
+textarea {
+    color: var(--gb-fg);
+    background-color: var(--gb-bg);
+    border: 1px solid var(--gb-bg3);
+    border-radius: 4px;
+}
+
+.form-control:focus {
+    border-color: var(--gb-blue);
+    outline: 0;
+    box-shadow: 0 0 6px rgba(131, 165, 152, 0.4);
+}
+
+.form-control::placeholder {
+    color: var(--gb-gray);
+}
+
+/* Panels */
+
+.panel {
+    background-color: var(--gb-bg1);
+    border-color: var(--gb-bg2);
+}
+
+.panel-default > .panel-heading {
+    color: var(--gb-fg);
+    background-color: var(--gb-bg2);
+    border-color: var(--gb-bg3);
+}
+
+.panel-body {
+    color: var(--gb-fg);
+}
+
+.panel-footer {
+    background-color: var(--gb-bg2);
+    color: var(--gb-gray);
+    border-color: var(--gb-bg3);
+}
+
+/* Navigation */
+
+.navbar-default {
+    background-color: var(--gb-bg1);
+    border-color: var(--gb-bg2);
+}
+
+.navbar-default .navbar-brand,
+.navbar-default .navbar-nav > li > a {
+    color: var(--gb-fg);
+}
+
+.navbar-default .navbar-brand:hover,
+.navbar-default .navbar-nav > li > a:hover,
+.navbar-default .navbar-nav > li > a:focus {
+    color: var(--gb-yellow);
+    background-color: var(--gb-bg2);
+}
+
+.navbar-default .navbar-nav > .active > a,
+.navbar-default .navbar-nav > .active > a:hover {
+    color: var(--gb-yellow);
+    background-color: var(--gb-bg2);
+}
+
+.navbar-inverse {
+    background-color: var(--gb-bg0);
+    border-color: var(--gb-bg2);
+}
+
+.navbar-inverse .navbar-brand,
+.navbar-inverse .navbar-nav > li > a {
+    color: var(--gb-fg);
+}
+
+/* Dropdowns */
+
+.dropdown-menu {
+    background-color: var(--gb-bg1);
+    border: 1px solid var(--gb-bg2);
+}
+
+.dropdown-menu > li > a {
+    color: var(--gb-fg);
+}
+
+.dropdown-menu > li > a:hover,
+.dropdown-menu > li > a:focus {
+    color: var(--gb-yellow);
+    background-color: var(--gb-bg2);
+}
+
+.dropdown-menu .divider {
+    background-color: var(--gb-bg2);
+}
+
+/* Tables */
+
+.table {
+    color: var(--gb-fg);
+}
+
+.table > thead > tr > th {
+    color: var(--gb-yellow);
+    border-bottom: 2px solid var(--gb-bg3);
+}
+
+.table > tbody > tr > td,
+.table > tbody > tr > th {
+    border-top: 1px solid var(--gb-bg2);
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+    background-color: var(--gb-bg1);
+}
+
+.table-hover > tbody > tr:hover {
+    background-color: var(--gb-bg2);
+}
+
+/* Alerts */
+
+.alert-success {
+    color: var(--gb-green);
+    background-color: #32361a;
+    border-color: var(--gb-green);
+}
+
+.alert-info {
+    color: var(--gb-blue);
+    background-color: #263238;
+    border-color: var(--gb-blue);
+}
+
+.alert-warning {
+    color: var(--gb-yellow);
+    background-color: #3c3320;
+    border-color: var(--gb-yellow);
+}
+
+.alert-danger {
+    color: var(--gb-red);
+    background-color: #3c2020;
+    border-color: var(--gb-red);
+}
+
+/* Labels and badges */
+
+.label-default {
+    background-color: var(--gb-bg3);
+}
+
+.label-primary {
+    background-color: var(--gb-blue);
+}
+
+.label-success {
+    background-color: var(--gb-green);
+    color: var(--gb-bg);
+}
+
+.label-warning {
+    background-color: var(--gb-yellow);
+    color: var(--gb-bg);
+}
+
+.label-danger {
+    background-color: var(--gb-red);
+}
+
+/* Wells */
+
+.well {
+    background-color: var(--gb-bg0);
+    border-color: var(--gb-bg2);
+    color: var(--gb-fg);
+    box-shadow: inset 0 1px 1px rgba(0,0,0,.15);
+}
+
+/* Pagination */
+
+.pagination > li > a,
+.pagination > li > span {
+    color: var(--gb-blue);
+    background-color: var(--gb-bg1);
+    border-color: var(--gb-bg2);
+}
+
+.pagination > li > a:hover {
+    color: var(--gb-yellow);
+    background-color: var(--gb-bg2);
+    border-color: var(--gb-bg3);
+}
+
+.pagination > .active > a {
+    color: var(--gb-bg);
+    background-color: var(--gb-yellow);
+    border-color: var(--gb-yellow);
+}
+
+/* Blockquotes */
+
+blockquote {
+    border-left-color: var(--gb-orange);
+    color: var(--gb-gray);
+}
+
+/* Code blocks */
+
+code {
+    color: var(--gb-red);
+    background-color: var(--gb-bg0);
+}
+
+pre {
+    color: var(--gb-fg);
+    background-color: var(--gb-bg0);
+    border-color: var(--gb-bg2);
+}
+
+/* Modal */
+
+.modal-content {
+    background-color: var(--gb-bg1);
+    color: var(--gb-fg);
+    border-color: var(--gb-bg2);
+}
+
+.modal-header,
+.modal-footer {
+    border-color: var(--gb-bg2);
+}
+
+.modal-header .close {
+    color: var(--gb-fg);
+}
+
+/* Progress bars */
+
+.progress {
+    background-color: var(--gb-bg0);
+}
+
+.progress-bar {
+    background-color: var(--gb-blue);
+}
+
+.progress-bar-success {
+    background-color: var(--gb-green);
+}
+
+.progress-bar-warning {
+    background-color: var(--gb-yellow);
+}
+
+.progress-bar-danger {
+    background-color: var(--gb-red);
+}
+
+/* Scrollbars */
+
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--gb-bg0);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--gb-bg3);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--gb-gray);
+}
+
+/* Text selection */
+
+::selection {
+    background-color: var(--gb-yellow);
+    color: var(--gb-bg);
+}
+
+/* Responsive layout */
+
+@media (max-width: 767px) {
+    #main-container {
+        width: 96%;
+        padding: 12px;
+        margin: 10px auto;
+    }
+
+    .box {
+        width: 100%;
+        height: auto;
+        min-height: 200px;
+        float: none;
+        margin: 0 0 15px 0;
+    }
+}
