@@ -23,7 +23,7 @@
             <div class="col-md-12">
                 <h4> UNITYBRIDGE ISP BILLING INSTALLER </h4>
                 <h5>Please Read Before Continue</h5>
-                <p><strong>Informasi Aplikasi</strong><br>
+                <p><strong>-------------------------</strong><br>
                     Application Name: ISP BILLING OS <br>
                     Release Date: 30/10/2015<br>
                     By: PHPNuxBill [ <a href="https://github.com/systems-jackal/UB-ISP-BILLING" target="_blank">https://github.com/systems-jackal/UB-ISP-BILLING</a> ]<br>
